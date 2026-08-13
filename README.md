@@ -132,8 +132,8 @@ Attrition is **highest among employees in their first 2 years**, suggesting onbo
 
 ## 📬 Connect With Me
 
-**LinkedIn:** [Add your LinkedIn URL]
-**Email:** [Add your email]
+**LinkedIn:** [(https://www.linkedin.com/in/dhiren-solanki-20b2bb313/)]
+**Email:** [uzumakidhiren4619@gmail.com]
 
 ---
 
